@@ -18,10 +18,18 @@
 | Desbloquear posições | **⋮ → Desbloquear as posições das teclas** (aparece um cadeado aberto "Pos" no topo) | Confirmado |
 | Mover tecla | Com as posições desbloqueadas, arrastar a tecla sobre outra: as duas trocam de lugar | Confirmado |
 | Incluir tecla | Selecionar uma tecla e tocar em **+ Tec**: a tecla nova entra à direita da selecionada | Confirmado |
-| Definir o que a tecla escreve | Campo de **Ação pressionar** → **Tipo de função** ▼ → **Escrever** → digitar o caractere no campo **Escrever** → OK | Em teste |
+| Definir o que a tecla escreve | Campo de **Ação pressionar** → **Tipo de função** ▼ → **Escrever** → tocar no campo **Escrever** → abre o seletor de caracteres (o teclado do celular não abre) → aba **Grupo**, lista **Caracteres principais** (nomes em inglês) → tocar no caractere → conferir o campo do topo → OK | Confirmado (tecla `\` feita) |
+| Símbolo desenhado na tecla | Não é preenchido sozinho pela função Escrever; fica no campo **Símbolo**, na mesma janela | Pendente |
 | Desfazer / refazer | Seta curva para a esquerda / para a direita, no topo | Confirmado |
 | Excluir tecla | Selecionar a tecla e usar **⋮ → Apagar** | Não testado |
 | Travar posições de novo | Tocar no cadeado "Pos" | Não testado |
+
+## Limitações e lições
+
+- Ao minimizar o app, ele volta à tela inicial e a tecla perde a seleção. Sair e voltar é trabalhoso para o cliente.
+- O site oficial (keyboarddesigner.com) está bloqueado na rede da sessão; o cliente recusou liberar em 03/12/2026.
+- Exportar/importar designs exige o pacote pago EDP (fonte: site oficial, via busca).
+- Lição: verificar os prints já recebidos antes de pedir um novo.
 
 ## Pedido do cliente
 
