@@ -415,12 +415,14 @@ O tripé de trabalho é:
 
 Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
 
-| Sigla | Nome | Nome anterior | Repositório | Situação em 20/12/2026 |
-|---|---|---|---|---|
-| CGF | Controle da Gestão Financeira | GF, CFF, GFF, controle_gastos | gestao-financeira-gf (renomeação pendente) | Em desenvolvimento |
-| RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rpi (renomeação pendente) | Versões Android e Windows em uso; migração para Flutter planejada |
-| GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao | Versão 8 |
-| ACM | Assistente de Conversão de Moedas | conversor_moedas | A criar | Em desenvolvimento; atualizará as cotações do CGF e funcionará como app autônomo |
+| Sigla | Nome | Nome anterior | Repositório |
+|---|---|---|---|
+| CGF | Controle da Gestão Financeira | GF, CFF, GFF, controle_gastos | gestao-financeira-gf (renomeação pendente) |
+| RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rpi (renomeação pendente) |
+| GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
+| ACM | Assistente de Conversão de Moedas | conversor_moedas | A criar |
+
+A situação de cada aplicativo (versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
 
 ## 14. CONFIABILIDADE DAS ENTREGAS
 
@@ -722,7 +724,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.1 | 25/11/2026 | Elaboração inicial, baseada no PGD e nas experiências de relacionamento entre o cliente e o ChatGPT. |
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
-| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
+| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR, com planilha anexa de controle — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
