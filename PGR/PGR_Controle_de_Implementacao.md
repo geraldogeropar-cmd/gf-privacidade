@@ -1,13 +1,13 @@
 # PGR — Controle de implementação
 
-Atualizado em 03/12/2026.
+Atualizado em 20/12/2026.
 
 ## Situação
 
 | Versão | Situação |
 |---|---|
 | 0.2 | Vigente (aplicação experimental). Referenciada no `CLAUDE.md` e no resumo das preferências do claude.ai. |
-| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. |
+| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. Em 20/12/2026, incluído o item 7.1.1 (formato do plano de ações), por determinação do cliente, com aplicação imediata. |
 
 ## Pendências
 

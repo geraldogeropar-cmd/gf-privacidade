@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Versão | 1.0 |
-| Data | 03/12/2026 |
+| Data | 03/12/2026 (atualizado em 20/12/2026) |
 | Elaboração | Claude (Anthropic), a partir do PGR v0.2, do PGD do GF (atualizado em 16/08/2026) e do PGI v1.7 (28/07/2026) |
 | Situação | Estrutura aprovada pelo cliente em 03/12/2026. Conteúdo **pendente de aprovação** — ver Anexo A |
 | Substitui | PGR v0.2, PGD — Padrão Geral de Desenvolvimento e Método de Trabalho do GF, e PGI — Padrão Geral de Interface v1.7. Após a aprovação, esses documentos ficam preservados como histórico, identificados como não vigentes (item 8.4) |
@@ -217,6 +217,22 @@ Antes de iniciar uma atividade relevante, a IA deverá identificar:
 - Riscos.
 - Resultado esperado.
 - Critérios de conclusão.
+
+#### 7.1.1. Plano de ações
+
+Todo plano de ações deverá ser apresentado em formato de tabela, contendo, no mínimo, as informações abaixo.
+
+Cabeçalho:
+
+- Título.
+- Data da elaboração.
+- Data da última atualização.
+- Data da próxima atualização.
+
+Colunas:
+
+| Descrição da ação | Responsável | Prazo | Status |
+|---|---|---|---|
 
 ### 7.2. Execução
 
@@ -676,6 +692,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.1 | 25/11/2026 | Elaboração inicial, baseada no PGD e nas experiências de relacionamento entre o cliente e o ChatGPT. |
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
+| 1.0 | 20/12/2026 | Inclusão do item 7.1.1 — formato do plano de ações, por determinação do cliente; demais requisitos preservados. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
