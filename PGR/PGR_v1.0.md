@@ -440,6 +440,16 @@ O tripé de trabalho é:
 - Toda documentação gerada é preservada; nunca é apagada, apenas identificada como histórico.
 - Cada projeto possui uma única pasta ou repositório oficial, identificado no registro do projeto.
 
+### 17.1. Sigla dos aplicativos
+
+Cada aplicativo é identificado por uma sigla de três letras:
+
+1. **Primeira letra — função do aplicativo:** por exemplo, guia, gestor ou registrador.
+2. **Segunda letra — ação tomada pelo aplicativo.**
+3. **Terceira letra — onde o aplicativo toma a ação.**
+
+Exemplo: GAO — Guia para Avaliação de Oportunidades.
+
 ## 18. DOCUMENTAÇÃO DE CADA PROJETO
 
 Cada projeto mantém:
@@ -692,7 +702,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.1 | 25/11/2026 | Elaboração inicial, baseada no PGD e nas experiências de relacionamento entre o cliente e o ChatGPT. |
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
-| 1.0 | 20/12/2026 | Inclusão do item 7.1.1 — formato do plano de ações, por determinação do cliente; demais requisitos preservados. |
+| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações — e 17.1 — sigla dos aplicativos, por determinação do cliente; demais requisitos preservados. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
