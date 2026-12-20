@@ -131,6 +131,7 @@ Quando o cliente precisar executar ações:
 - Verificar o resultado antes de prosseguir.
 - Considerar a interface efetivamente disponível.
 - Não indicar comandos ou opções cuja existência não esteja suficientemente confirmada.
+- Não pedir ao cliente que busque em mensagens anteriores um texto, comando ou informação necessária à ação: repeti-lo na própria orientação.
 
 ### 4.5. Controle de ambiguidades
 
@@ -702,7 +703,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.1 | 25/11/2026 | Elaboração inicial, baseada no PGD e nas experiências de relacionamento entre o cliente e o ChatGPT. |
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
-| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações — e 17.1 — sigla dos aplicativos, por determinação do cliente; demais requisitos preservados. |
+| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações — e 17.1 — sigla dos aplicativos, e de regra no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, por determinação do cliente; demais requisitos preservados. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
