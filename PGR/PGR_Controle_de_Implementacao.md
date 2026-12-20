@@ -7,7 +7,7 @@ Atualizado em 20/12/2026.
 | Versão | Situação |
 |---|---|
 | 0.2 | Vigente (aplicação experimental). Referenciada no `CLAUDE.md` e no resumo das preferências do claude.ai. |
-| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. Em 20/12/2026, incluídos os itens 7.1.1 (formato do plano de ações) e 17.1 (sigla dos aplicativos) e uma regra no item 4.4 (repetir na orientação, sem pedir busca em mensagens anteriores), por determinação do cliente, com aplicação imediata. |
+| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. Em 20/12/2026, incluídos os itens 7.1.1 (formato do plano de ações) e 17.1 (sigla dos aplicativos) e regras no item 4.4 (repetir na orientação, sem pedir busca em mensagens anteriores; enviar em formato adequado à cópia), por determinação do cliente, com aplicação imediata. |
 
 ## Pendências
 
