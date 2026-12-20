@@ -452,6 +452,13 @@ Cada aplicativo é identificado por uma sigla de três letras:
 
 Exemplo: GAO — Guia para Avaliação de Oportunidades.
 
+A sigla é usada em (decisão do cliente de 10/12/2026):
+
+- Identificação do aplicativo: `com.geraldopim.<sigla>`.
+- E-mail do aplicativo: `<sigla>@geropar.com.br`.
+- Nome do repositório.
+- Prefixo dos nomes dos arquivos gerados pelo aplicativo.
+
 ## 18. DOCUMENTAÇÃO DE CADA PROJETO
 
 Cada projeto mantém:
