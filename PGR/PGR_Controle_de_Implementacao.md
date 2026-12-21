@@ -13,14 +13,13 @@ Atualizado em 21/12/2026.
 
 - `CLAUDE.md` deste repositório aponta para a v1.0.
 - v0.2 identificada como não vigente.
-- Resumo das preferências do claude.ai atualizado neste repositório (`PGR_resumo_preferencias.txt`).
+- Resumo das preferências do claude.ai atualizado neste repositório (`PGR_resumo_preferencias.txt`) e colado pelo cliente em Configurações > Seu Claude > Instruções.
 
 ## Pendências
 
-1. Cliente: colar o novo `PGR_resumo_preferencias.txt` nas preferências do claude.ai (Configurações > Perfil > Instruções).
-2. Com gravação liberada no repositório `gestao-financeira-gf`:
+1. Com gravação liberada no repositório `gestao-financeira-gf`:
    - marcar PGD e PGI v1.7 como não vigentes (histórico);
    - incluir referência ao PGR no `CLAUDE.md` do CGF, sem apagar o conteúdo existente;
    - rever a configuração de aprovações automáticas do CGF (PGR item 6.3).
-3. Incluir referência ao PGR v1.0 no `CLAUDE.md` dos demais apps (RMI, GAO, ACM) — ação 8 do plano de ações (repositório gestao-apps).
-4. O `PGR_v0.2.pdf` original permanece sem marcação interna; a identificação de não vigente está neste controle e no `PGR_v0.2.md`.
+2. Incluir referência ao PGR v1.0 no `CLAUDE.md` dos demais apps (RMI, GAO, ACM) — ação 8 do plano de ações (repositório gestao-apps).
+3. O `PGR_v0.2.pdf` original permanece sem marcação interna; a identificação de não vigente está neste controle e no `PGR_v0.2.md`.
