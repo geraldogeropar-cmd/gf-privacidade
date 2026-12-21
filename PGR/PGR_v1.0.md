@@ -422,7 +422,7 @@ Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
 | GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
 | ACM | Assistente de Conversão de Moedas | conversor_moedas | A criar |
 
-A situação de cada aplicativo (versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
+A situação de cada aplicativo (ícone, versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
 
 ## 14. CONFIABILIDADE DAS ENTREGAS
 
@@ -726,6 +726,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
 | 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR, com planilha anexa de controle — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 21/12/2026 | Aprovação integral pelo cliente (texto e anexos). Passa a vigente, substituindo a v0.2. O documento continua evolutivo (item 12). |
+| 1.0 | 21/12/2026 | Item 13.1: planilha anexa passa a registrar também o ícone de cada app, por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
