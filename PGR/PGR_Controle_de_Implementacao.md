@@ -1,13 +1,13 @@
 # PGR — Controle de implementação
 
-Atualizado em 03/12/2026.
+Atualizado em 20/12/2026.
 
 ## Situação
 
 | Versão | Situação |
 |---|---|
 | 0.2 | Vigente (aplicação experimental). Referenciada no `CLAUDE.md` e no resumo das preferências do claude.ai. |
-| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. |
+| 1.0 | Montada em 03/12/2026 (`PGR_v1.0.md` / `.pdf`). Estrutura aprovada; conteúdo em análise pelo cliente. Em 20/12/2026, incluídos os itens 7.1.1 (formato do plano de ações) , 13.1 (aplicativos sujeitos ao PGR, com planilha anexa Controle_dos_Apps.xlsx no repositório gestao-apps) e 17.1 (sigla dos aplicativos) e regras no item 4.4 (repetir na orientação, sem pedir busca em mensagens anteriores; enviar em formato adequado à cópia), por determinação do cliente, com aplicação imediata. |
 
 ## Pendências
 

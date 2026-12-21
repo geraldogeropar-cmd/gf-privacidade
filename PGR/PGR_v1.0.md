@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Versão | 1.0 |
-| Data | 03/12/2026 |
+| Data | 03/12/2026 (atualizado em 20/12/2026) |
 | Elaboração | Claude (Anthropic), a partir do PGR v0.2, do PGD do GF (atualizado em 16/08/2026) e do PGI v1.7 (28/07/2026) |
 | Situação | Estrutura aprovada pelo cliente em 03/12/2026. Conteúdo **pendente de aprovação** — ver Anexo A |
 | Substitui | PGR v0.2, PGD — Padrão Geral de Desenvolvimento e Método de Trabalho do GF, e PGI — Padrão Geral de Interface v1.7. Após a aprovação, esses documentos ficam preservados como histórico, identificados como não vigentes (item 8.4) |
@@ -131,6 +131,8 @@ Quando o cliente precisar executar ações:
 - Verificar o resultado antes de prosseguir.
 - Considerar a interface efetivamente disponível.
 - Não indicar comandos ou opções cuja existência não esteja suficientemente confirmada.
+- Não pedir ao cliente que busque em mensagens anteriores um texto, comando ou informação necessária à ação: repeti-lo na própria orientação.
+- Sempre que o cliente precisar copiar algo, enviar no formato adequado à cópia: bloco próprio (bloco de código, com botão de copiar), separado das explicações e contendo somente o que deve ser copiado.
 
 ### 4.5. Controle de ambiguidades
 
@@ -217,6 +219,22 @@ Antes de iniciar uma atividade relevante, a IA deverá identificar:
 - Riscos.
 - Resultado esperado.
 - Critérios de conclusão.
+
+#### 7.1.1. Plano de ações
+
+Todo plano de ações deverá ser apresentado em formato de tabela, contendo, no mínimo, as informações abaixo.
+
+Cabeçalho:
+
+- Título.
+- Data da elaboração.
+- Data da última atualização.
+- Data da próxima atualização.
+
+Colunas:
+
+| Descrição da ação | Responsável | Prazo | Status |
+|---|---|---|---|
 
 ### 7.2. Execução
 
@@ -393,6 +411,19 @@ O tripé de trabalho é:
 2. Excelência no produto — parte da IA.
 3. Usuário do produto muito satisfeito — objetivo final que une as duas partes.
 
+### 13.1. Aplicativos sujeitos ao PGR
+
+Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
+
+| Sigla | Nome | Nome anterior | Repositório |
+|---|---|---|---|
+| CGF | Controle da Gestão Financeira | GF, CFF, GFF, controle_gastos | gestao-financeira-gf (renomeação pendente) |
+| RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rpi (renomeação pendente) |
+| GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
+| ACM | Assistente de Conversão de Moedas | conversor_moedas | A criar |
+
+A situação de cada aplicativo (versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
+
 ## 14. CONFIABILIDADE DAS ENTREGAS
 
 - Toda modificação concluída e testada gera um registro no controle de versões (commit), com descrição clara do que mudou, para permitir reversão.
@@ -423,6 +454,23 @@ O tripé de trabalho é:
 
 - Toda documentação gerada é preservada; nunca é apagada, apenas identificada como histórico.
 - Cada projeto possui uma única pasta ou repositório oficial, identificado no registro do projeto.
+
+### 17.1. Sigla dos aplicativos
+
+Cada aplicativo é identificado por uma sigla de três letras:
+
+1. **Primeira letra — função do aplicativo:** por exemplo, guia, gestor ou registrador.
+2. **Segunda letra — ação tomada pelo aplicativo.**
+3. **Terceira letra — onde o aplicativo toma a ação.**
+
+Exemplo: GAO — Guia para Avaliação de Oportunidades.
+
+A sigla é usada em (decisão do cliente de 10/12/2026):
+
+- Identificação do aplicativo: `com.geraldopim.<sigla>`.
+- E-mail do aplicativo: `<sigla>@geropar.com.br`.
+- Nome do repositório.
+- Prefixo dos nomes dos arquivos gerados pelo aplicativo.
 
 ## 18. DOCUMENTAÇÃO DE CADA PROJETO
 
@@ -676,6 +724,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.1 | 25/11/2026 | Elaboração inicial, baseada no PGD e nas experiências de relacionamento entre o cliente e o ChatGPT. |
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
+| 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR, com planilha anexa de controle — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
