@@ -7,8 +7,8 @@
 | Versão | 1.0 |
 | Data | 03/12/2026 (atualizado em 20/12/2026) |
 | Elaboração | Claude (Anthropic), a partir do PGR v0.2, do PGD do GF (atualizado em 16/08/2026) e do PGI v1.7 (28/07/2026) |
-| Situação | Estrutura aprovada pelo cliente em 03/12/2026. Conteúdo **pendente de aprovação** — ver Anexo A |
-| Substitui | PGR v0.2, PGD — Padrão Geral de Desenvolvimento e Método de Trabalho do GF, e PGI — Padrão Geral de Interface v1.7. Após a aprovação, esses documentos ficam preservados como histórico, identificados como não vigentes (item 8.4) |
+| Situação | **Vigente desde 21/12/2026.** Estrutura aprovada em 03/12/2026; conteúdo integral e anexos (Anexo A e planilha Controle_dos_Apps.xlsx) aprovados pelo cliente em 21/12/2026 |
+| Substitui | PGR v0.2, PGD — Padrão Geral de Desenvolvimento e Método de Trabalho do GF, e PGI — Padrão Geral de Interface v1.7. Esses documentos ficam preservados como histórico, identificados como não vigentes (item 8.4) |
 
 ---
 
@@ -700,7 +700,7 @@ A implementação em código de cada componente fica no manual de interface do a
 
 # ANEXO A — PONTOS PARA APROVAÇÃO DO CLIENTE
 
-Divergências entre os documentos de origem, resolvidas nesta versão. Cada ponto entra em vigor com a aprovação do PGR 1.0.
+Divergências entre os documentos de origem, resolvidas nesta versão. Pontos aprovados com o PGR 1.0 em 21/12/2026.
 
 | Nº | Tema | Origem da divergência | Solução adotada |
 |---|---|---|---|
@@ -725,6 +725,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Cada pont
 | 0.2 | 28/11/2026 | Inclusão do item 8.6 — continuidade entre conversas de um projeto, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 03/12/2026 | Documento único, por determinação do cliente: incorporação das regras gerais do PGD (Parte 2) e do PGI v1.7 (Parte 3); hierarquia documental revista (item 8.3); divergências resolvidas conforme o Anexo A. Parte 1 preservada, com ajustes nos itens 1, 2.3, 8.3 e 11. |
 | 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR, com planilha anexa de controle — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
+| 1.0 | 21/12/2026 | Aprovação integral pelo cliente (texto e anexos). Passa a vigente, substituindo a v0.2. O documento continua evolutivo (item 12). |
 
 Elaboração da versão 1.0: Claude (Anthropic).
-Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo pendente.
+Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.

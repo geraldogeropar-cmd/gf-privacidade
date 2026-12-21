@@ -1,5 +1,7 @@
 # PGR — Padrão Geral de Relacionamento entre Cliente e Inteligência Artificial
 
+> **NÃO VIGENTE desde 21/12/2026.** Substituído pelo PGR v1.0 (`PGR_v1.0.md` / `.pdf`). Preservado como histórico (item 8.4 do PGR v1.0).
+
 Versão: 0.2
 Data: 28/11/2026
 Elaboração: ChatGPT — GPT-6.2
