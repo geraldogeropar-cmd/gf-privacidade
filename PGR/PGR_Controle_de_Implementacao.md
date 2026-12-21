@@ -2,6 +2,10 @@
 
 Atualizado em 21/12/2026.
 
+## Regra de manutenção
+
+- `PGR_vigente.md` (link fixo usado por outras IAs) é atualizado a cada alteração aprovada, junto com a versão numerada e o PDF. Instruções em `Como_usar_o_PGR_em_outras_IAs.md`.
+
 ## Situação
 
 | Versão | Situação |
