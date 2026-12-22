@@ -56,6 +56,8 @@ Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova col
 
 Limitação conferida em 22/12/2026: a ferramenta de leitura de páginas do claude.ai devolveu uma cópia guardada do link de 21/12/2026 23h41 (UTC), sem a alteração do item 7.5 publicada horas depois. Logo, alterações do PGR podem levar horas para chegar às conversas pelo link. Por isso, toda alteração que mudar comportamento esperado nas conversas deve ir também para o resumo (e ser recolada).
 
+Solução adotada em 22/12/2026 (11h27): a cópia guardada é por endereço; acrescentar ao link um complemento novo (`?v=AAAAMMDDHHMM`) faz a ferramenta buscar a versão atual — testado: o link com `?v=20261222` trouxe o item 7.5 já atualizado, enquanto o link puro seguia com a cópia de 21/12 23h41 UTC (mais de 15 h de atraso, medido às 10h03 e 11h06). As instruções do claude.ai foram recoladas pelo cliente com essa forma. Outras IAs devem usar a mesma forma (ver Como_usar_o_PGR_em_outras_IAs.md).
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
