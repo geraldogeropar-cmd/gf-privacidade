@@ -50,6 +50,12 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 3. CLAUDE.md dos apps e do notebook: leem o PGR pelo link fixo; nada a alterar. ✓
 4. Checklist publicado em gestao-apps/CHECKLIST_ENCERRAMENTO.md; plano com coluna "Onde se faz". ✓
 
+## Verificação de 22/12/2026 (item 29 — retirada do nome "Método PIM")
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências: não cita o item; nada a alterar. ✓
+3. CLAUDE.md do CGF ainda chama a regra de "Método Pim" (seção 4): pendência informada ao cliente.
+
 ## Regra de manutenção do resumo (22/12/2026)
 
 Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova colagem. Recolar o resumo só quando a alteração mudar um dos 9 itens do resumo.
