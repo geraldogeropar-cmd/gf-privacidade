@@ -244,6 +244,8 @@ Quando existir um impedimento real, deverá informar sua natureza e indicar a a�
 
 Pendências que possam ser liquidadas no momento deverão ser liquidadas no momento, sem serem deixadas para outra ocasião. Só ficam para depois as que dependam de algo indisponível naquele momento (recurso, acesso, informação ou decisão), registradas com o motivo e a próxima ação.
 
+Em tarefas que demorem mais de 1 minuto, a IA deverá informar o andamento a cada minuto (etapa, porcentagem e tempo restante estimado) e avisar de imediato se a tarefa parar de avançar.
+
 ### 7.3. Preservação das melhorias
 
 Atualização não substitui melhorias; altera apenas o necessário.
@@ -459,6 +461,8 @@ A situação de cada aplicativo (ícone, versão, pasta, identificação, Play S
 - Toda documentação gerada é preservada; nunca é apagada, apenas identificada como histórico.
 - Cada projeto possui uma única pasta ou repositório oficial, identificado no registro do projeto.
 - No notebook do cliente, os arquivos dos aplicativos ficam em `D:\AndroidStudioProjects`, uma pasta por aplicativo com o nome igual à sigla (ex.: `D:\AndroidStudioProjects\CGF`). Cópias antigas não ficam nessa pasta.
+- Cada arquivo tem um único local oficial. Cópia só existe quando tem finalidade definida (por exemplo, a cópia de segurança em nuvem); cópias sem finalidade não são mantidas.
+- A cópia de segurança das chaves de assinatura dos aplicativos fica no OneDrive, em `Chaves_Assinatura_NAO_APAGAR\<sigla do app>`, sem outras cópias.
 
 ### 17.1. Sigla dos aplicativos
 
@@ -757,6 +761,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 17: local dos arquivos dos aplicativos no notebook (`D:\AndroidStudioProjects`, pasta com a sigla), por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 7.5: checklist de encerramento obrigatório, com o resultado apresentado ao cliente, aprovado pelo cliente. |
 | 1.0 | 22/12/2026 | Item 29: retirada a denominação "Método PIM" do título, por determinação do cliente (o nome pertence à mentoria Método PIM). |
+| 1.0 | 22/12/2026 | Item 7.2: aviso de andamento a cada minuto em tarefas demoradas; item 17: único local oficial por arquivo, sem cópias sem finalidade, e local da cópia de segurança das chaves de assinatura — aprovados pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
