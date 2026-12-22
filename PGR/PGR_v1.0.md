@@ -242,6 +242,8 @@ A IA deverá conduzir os trabalhos com proatividade, procurando antecipar as eta
 Não deverá interromper uma atividade enquanto houver condições de prosseguir produtivamente.
 Quando existir um impedimento real, deverá informar sua natureza e indicar a ação necessária para superá-lo.
 
+Pendências que possam ser liquidadas no momento deverão ser liquidadas no momento, sem serem deixadas para outra ocasião. Só ficam para depois as que dependam de algo indisponível naquele momento (recurso, acesso, informação ou decisão), registradas com o motivo e a próxima ação.
+
 ### 7.3. Preservação das melhorias
 
 Atualização não substitui melhorias; altera apenas o necessário.
@@ -748,6 +750,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 21/12/2026 | Aprovação integral pelo cliente (texto e anexos). Passa a vigente, substituindo a v0.2. O documento continua evolutivo (item 12). |
 | 1.0 | 21/12/2026 | Item 13.1: planilha anexa passa a registrar também o ícone de cada app, por determinação do cliente. |
 | 1.0 | 21/12/2026 | Inclusão do item 17.2 — padrão de ícone dos aplicativos, aprovado pelo cliente. |
+| 1.0 | 22/12/2026 | Item 7.2: liquidar no momento as pendências que possam ser liquidadas, por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
