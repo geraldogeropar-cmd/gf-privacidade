@@ -9,3 +9,4 @@ O documento que rege o relacionamento com o cliente é o **PGR** (Padrão Geral 
 - Planos de ações seguem o formato do item 7.1.1.
 - Registrar decisões, parâmetros e pendências dos projetos em documentos deste repositório (itens 8.1 e 8.5). Plano de ações e controle dos apps: repositório privado `gestao-apps`.
 - A cada alteração aprovada do PGR, atualizar também `PGR/PGR_vigente.md` (link fixo usado por outras IAs) e o PDF.
+- Sempre que o PGR mudar ou um app for criado, fazer a verificação obrigatória de `PGR/PGR_Controle_de_Implementacao.md` (Regra de manutenção) e registrar o resultado.
