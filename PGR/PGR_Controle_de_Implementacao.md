@@ -9,7 +9,7 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 1. `PGR_vigente.md` e PDF atualizados.
 2. Resumo nas preferências do claude.ai (Configurações > Seu Claude > Instruções) coerente com o PGR.
 3. `CLAUDE.md` de cada app (repositório) com a regra principal apontando para o link fixo do PGR.
-4. `CLAUDE.md` geral do notebook (`C:\Users\geral\.claude\CLAUDE.md`) com a mesma regra.
+4. `CLAUDE.md` geral do notebook (`.claude\CLAUDE.md`, na pasta do usuário do Windows) com a mesma regra.
 5. Item 13.1 do PGR e planilha `Controle_dos_Apps.xlsx` com todos os apps.
 6. Cada ponto verificado com evidência, não presumido (item 5).
 
