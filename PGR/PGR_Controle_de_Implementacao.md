@@ -54,7 +54,7 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 
 1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
 2. Resumo das preferências: não cita o item; nada a alterar. ✓
-3. CLAUDE.md do CGF ainda chama a regra de "Método Pim" (seção 4): pendência informada ao cliente.
+3. CLAUDE.md e PGD do CGF: nome padronizado para "Valores monetários" (PR no gestao-financeira-gf, 22/12/2026). ✓
 
 ## Regra de manutenção do resumo (22/12/2026)
 
