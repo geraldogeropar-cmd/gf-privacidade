@@ -458,6 +458,7 @@ A situação de cada aplicativo (ícone, versão, pasta, identificação, Play S
 
 - Toda documentação gerada é preservada; nunca é apagada, apenas identificada como histórico.
 - Cada projeto possui uma única pasta ou repositório oficial, identificado no registro do projeto.
+- No notebook do cliente, os arquivos dos aplicativos ficam em `D:\AndroidStudioProjects`, uma pasta por aplicativo com o nome igual à sigla (ex.: `D:\AndroidStudioProjects\CGF`). Cópias antigas não ficam nessa pasta.
 
 ### 17.1. Sigla dos aplicativos
 
@@ -753,6 +754,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 21/12/2026 | Item 13.1: planilha anexa passa a registrar também o ícone de cada app, por determinação do cliente. |
 | 1.0 | 21/12/2026 | Inclusão do item 17.2 — padrão de ícone dos aplicativos, aprovado pelo cliente. |
 | 1.0 | 22/12/2026 | Item 7.2: liquidar no momento as pendências que possam ser liquidadas, por determinação do cliente. |
+| 1.0 | 22/12/2026 | Item 17: local dos arquivos dos aplicativos no notebook (`D:\AndroidStudioProjects`, pasta com a sigla), por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
