@@ -63,6 +63,12 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 3. CLAUDE.md dos apps: leem o PGR pelo link fixo; nada a alterar. ✓
 4. Pasta das chaves no OneDrive: renomear `GF_Chave_Assinatura_NAO_APAGAR` para `Chaves_Assinatura_NAO_APAGAR`, trazer a chave do RMI do Google Drive e retirar a cópia de lá — pedido ao Claude Code do notebook em 22/12/2026; plano e planilha atualizados depois da conferência. Pendente.
 
+## Verificação de 22/12/2026 (item 4.1 — falar só o necessário)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências: o item 2 já pede comunicação curta, sem informações não pedidas; nada a recolar. ✓
+3. CLAUDE.md dos apps: leem o PGR pelo link fixo; nada a alterar. ✓
+
 ## Regra de manutenção do resumo (22/12/2026)
 
 Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova colagem. Recolar o resumo só quando a alteração mudar um dos 9 itens do resumo.
