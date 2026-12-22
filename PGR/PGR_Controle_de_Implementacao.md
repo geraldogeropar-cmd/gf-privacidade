@@ -43,6 +43,13 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 3. CLAUDE.md dos apps e do notebook: leem o PGR pelo link fixo; nada a alterar. ✓
 4. Planilha Controle_dos_Apps.xlsx: coluna Pasta já com D:\AndroidStudioProjects\<sigla>. ✓
 
+## Verificação de 22/12/2026 (alteração do item 7.5 — checklist de encerramento)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados; link fixo conferido. ✓
+2. Resumo das preferências atualizado (item 8); colagem pelo cliente em Configurações > Seu Claude > Instruções: pendente até confirmação.
+3. CLAUDE.md dos apps e do notebook: leem o PGR pelo link fixo; nada a alterar. ✓
+4. Checklist publicado em gestao-apps/CHECKLIST_ENCERRAMENTO.md; plano com coluna "Onde se faz". ✓
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
