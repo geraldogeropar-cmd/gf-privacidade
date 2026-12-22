@@ -69,6 +69,11 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 2. Resumo das preferências: o item 2 já pede comunicação curta, sem informações não pedidas; nada a recolar. ✓
 3. CLAUDE.md dos apps: leem o PGR pelo link fixo; nada a alterar. ✓
 
+## Verificação de 22/12/2026 (item 8.5 — releitura do PGR)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências e CLAUDE.md dos apps: leem o PGR pelo link; nada a alterar. ✓
+
 ## Regra de manutenção do resumo (22/12/2026)
 
 Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova colagem. Recolar o resumo só quando a alteração mudar um dos 9 itens do resumo.

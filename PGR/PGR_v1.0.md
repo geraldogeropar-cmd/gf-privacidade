@@ -304,6 +304,8 @@ A IA deverá recuperar os registros disponíveis antes de retomar uma atividade.
 Não deverá presumir que informações estejam permanentemente disponíveis em sua memória.
 Quando necessário, deverão ser utilizados documentos de referência acessíveis nas diferentes sessões de trabalho.
 
+A IA deverá reler o PGR vigente antes de cada orientação passo a passo ao cliente e de cada alteração em documento, para não perder as regras de vista.
+
 ### 8.6. Continuidade entre conversas de um projeto
 
 Conversas destinadas ao desenvolvimento continuado de um projeto deverão ser identificadas pelo mesmo nome-base, seguido da indicação sequencial da parte: P1, P2, P3 e assim sucessivamente.
@@ -765,6 +767,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 29: retirada a denominação "Método PIM" do título, por determinação do cliente (o nome pertence à mentoria Método PIM). |
 | 1.0 | 22/12/2026 | Item 7.2: aviso de andamento a cada minuto em tarefas demoradas; item 17: único local oficial por arquivo, sem cópias sem finalidade, e local da cópia de segurança das chaves de assinatura — aprovados pelo cliente. |
 | 1.0 | 22/12/2026 | Item 4.1: regra em destaque — falar só o necessário para o momento; alerta de risco futuro em uma frase curta — por determinação do cliente. |
+| 1.0 | 22/12/2026 | Item 8.5: releitura do PGR antes de cada orientação passo a passo e de cada alteração em documento, aprovada pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
