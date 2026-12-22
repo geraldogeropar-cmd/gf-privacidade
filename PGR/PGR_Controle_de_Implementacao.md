@@ -54,6 +54,8 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 
 Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova colagem. Recolar o resumo só quando a alteração mudar um dos 9 itens do resumo.
 
+Limitação conferida em 22/12/2026: a ferramenta de leitura de páginas do claude.ai devolveu uma cópia guardada do link de 21/12/2026 23h41 (UTC), sem a alteração do item 7.5 publicada horas depois. Logo, alterações do PGR podem levar horas para chegar às conversas pelo link. Por isso, toda alteração que mudar comportamento esperado nas conversas deve ir também para o resumo (e ser recolada).
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
