@@ -422,7 +422,7 @@ Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
 | CGF | Controle da Gestão Financeira | GF, CFF, GFF, controle_gastos | gestao-financeira-gf (renomeação pendente) |
 | RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rpi (renomeação pendente) |
 | GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
-| ACM | Assistente de Conversão de Moedas | conversor_moedas | A criar |
+| ACM | Assistente de Conversão de Moedas | conversor_moedas, CM — Conversor de Moedas | acm |
 
 A situação de cada aplicativo (ícone, versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
 
