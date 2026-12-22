@@ -36,6 +36,13 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 3. CLAUDE.md dos apps (CGF, RMI, GAO, ACM) e do notebook: apontam para o link fixo, que já traz a regra; nada a alterar. ✓
 4. Item 13.1 e planilha: sem mudança de apps. ✓
 
+## Verificação de 22/12/2026 (alteração do item 17 — pastas dos apps no notebook)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados; link fixo conferido. ✓
+2. Resumo das preferências: item não consta do resumo; nada a alterar. ✓
+3. CLAUDE.md dos apps e do notebook: leem o PGR pelo link fixo; nada a alterar. ✓
+4. Planilha Controle_dos_Apps.xlsx: coluna Pasta já com D:\AndroidStudioProjects\<sigla>. ✓
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
