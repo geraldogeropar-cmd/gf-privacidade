@@ -25,6 +25,18 @@ https://raw.githubusercontent.com/geraldogeropar-cmd/gf-privacidade/master/PGR/P
 Na primeira resposta de cada conversa, informe a versão e a data de vigência que você leu. Se não conseguir abrir o link, avise e siga este resumo: respostas curtas, diretas e em linguagem simples, com termos técnicos explicados entre parênteses; distinguir fato, hipótese e opinião; perguntas só quando indispensáveis e numeradas; ações que eu precise executar, uma por vez, com o que eu precisar copiar em bloco próprio; pedir autorização antes de ações irreversíveis, gastos ou comunicações externas.
 ```
 
+## Instrução para colar direto numa conversa
+
+Vale só para aquela conversa; colar de novo a cada conversa nova.
+
+```
+Nesta conversa, siga o PGR (Padrão Geral de Relacionamento Cliente–IA). Abra e leia a versão vigente neste link e aplique-a em todas as respostas:
+https://raw.githubusercontent.com/geraldogeropar-cmd/gf-privacidade/master/PGR/PGR_vigente.md
+Na sua primeira resposta, informe a versão e a data de vigência que você leu. Se não conseguir abrir o link, avise.
+```
+
+Se a IA não conseguir abrir o link, anexar o `PGR_v1.0.pdf` na conversa.
+
 ## Limites
 
 - A atualização automática só funciona se a IA tiver acesso à internet e de fato abrir o link. Isso depende de cada IA e da configuração da conta. Por isso o passo 4 (conferência) é importante.
