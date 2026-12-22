@@ -650,7 +650,7 @@ Formulário, registros, edição e exclusão, busca, relatório, rolagem, menus,
 - Animações e transições não atrasam tarefas frequentes.
 - Espaços, linhas vazias e cabeçalhos sem função informativa são eliminados, sem prejudicar a separação visual entre áreas.
 
-## 29. VALORES MONETÁRIOS — MÉTODO PIM
+## 29. VALORES MONETÁRIOS
 
 Em aplicativos financeiros:
 
@@ -758,6 +758,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 7.2: liquidar no momento as pendências que possam ser liquidadas, por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 17: local dos arquivos dos aplicativos no notebook (`D:\AndroidStudioProjects`, pasta com a sigla), por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 7.5: checklist de encerramento obrigatório, com o resultado apresentado ao cliente, aprovado pelo cliente. |
+| 1.0 | 22/12/2026 | Item 29: retirada a denominação "Método PIM" do título, por determinação do cliente (o nome pertence à mentoria Método PIM). |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
