@@ -74,6 +74,11 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
 2. Resumo das preferências e CLAUDE.md dos apps: leem o PGR pelo link; nada a alterar. ✓
 
+## Verificação de 22/12/2026 (item 16 — restaurar backup pelo Compartilhar)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. CGF já segue a regra (versão 4064). RMI, GAO e ACM: aplicar quando tiverem backup. Resumo das preferências: nada a recolar. ✓
+
 ## Regra de manutenção do resumo (22/12/2026)
 
 Alteração do PGR chega às conversas do claude.ai pelo link fixo, sem nova colagem. Recolar o resumo só quando a alteração mudar um dos 9 itens do resumo.

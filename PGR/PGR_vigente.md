@@ -460,6 +460,7 @@ A situação de cada aplicativo (ícone, versão, pasta, identificação, Play S
 - Nunca registrar senhas, chaves ou dados reais no código ou no controle de versões, porque o histórico os preserva permanentemente.
 - Versão de depuração somente para desenvolvimento; distribuição somente com versão assinada com chave própria.
 - Backup e exportação sempre sob controle explícito do usuário.
+- Restaurar o backup deve ser simples para o usuário final, sem conhecimento técnico: no app onde o arquivo foi guardado (WhatsApp, Google Drive, e-mail etc.), tocar e segurar o arquivo, tocar em Compartilhar e escolher o aplicativo. O próprio aplicativo mostra essas instruções ao restaurar e ao fazer o backup; procurar o arquivo pelo seletor do aparelho fica só como alternativa.
 - Controle de acesso (por exemplo, biometria) e criptografia local avaliados conforme o risco dos dados tratados.
 
 ## 17. PRESERVAÇÃO E ORGANIZAÇÃO
@@ -770,6 +771,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 7.2: aviso de andamento a cada minuto em tarefas demoradas; item 17: único local oficial por arquivo, sem cópias sem finalidade, e local da cópia de segurança das chaves de assinatura — aprovados pelo cliente. |
 | 1.0 | 22/12/2026 | Item 4.1: regra em destaque — falar só o necessário para o momento; alerta de risco futuro em uma frase curta — por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 8.5: releitura do PGR antes de cada orientação passo a passo e de cada alteração em documento, aprovada pelo cliente. |
+| 1.0 | 22/12/2026 | Item 16: restaurar o backup pelo Compartilhar, simples para o usuário final — validado no CGF e aprovado pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
