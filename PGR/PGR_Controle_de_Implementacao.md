@@ -29,11 +29,18 @@ Verificação obrigatória do Claude sempre que o PGR mudar ou um app novo for c
 - v0.2 identificada como não vigente.
 - Resumo das preferências do claude.ai atualizado neste repositório (`PGR_resumo_preferencias.txt`) e colado pelo cliente em Configurações > Seu Claude > Instruções.
 
+## Verificação de 22/12/2026 (alteração do item 7.2 — liquidar pendências no momento)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados; link fixo conferido com a regra nova. ✓
+2. Resumo das preferências atualizado e colado pelo cliente em Configurações > Seu Claude > Instruções (confirmado: "Salvo"). ✓
+3. CLAUDE.md dos apps (CGF, RMI, GAO, ACM) e do notebook: apontam para o link fixo, que já traz a regra; nada a alterar. ✓
+4. Item 13.1 e planilha: sem mudança de apps. ✓
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
    - marcar PGD e PGI v1.7 como não vigentes (histórico);
-   - incluir referência ao PGR no `CLAUDE.md` do CGF, sem apagar o conteúdo existente;
+   - ~~incluir referência ao PGR no `CLAUDE.md` do CGF~~ — concluído em 22/12/2026;
    - rever a configuração de aprovações automáticas do CGF (PGR item 6.3).
-2. Incluir referência ao PGR v1.0 no `CLAUDE.md` dos demais apps (RMI, GAO, ACM) — ação 8 do plano de ações (repositório gestao-apps).
+2. ~~Incluir referência ao PGR v1.0 no `CLAUDE.md` dos demais apps (RMI, GAO, ACM)~~ — concluído em 22/12/2026 (ação 18 do plano).
 3. O `PGR_v0.2.pdf` original permanece sem marcação interna; a identificação de não vigente está neste controle e no `PGR_v0.2.md`.
