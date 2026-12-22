@@ -472,6 +472,26 @@ A sigla é usada em (decisão do cliente de 10/12/2026):
 - Nome do repositório.
 - Prefixo dos nomes dos arquivos gerados pelo aplicativo.
 
+### 17.2. Ícone dos aplicativos
+
+Todos os aplicativos seguem o mesmo padrão de ícone (aprovado pelo cliente em 21/12/2026):
+
+- **Forma:** quadrado com cantos arredondados, fundo de uma cor só.
+- **Símbolo:** branco, com a mesma espessura de traço em todos os aplicativos; elementos de apoio em branco mais claro.
+- **Sem letras no ícone:** a sigla aparece no nome do aplicativo, embaixo do ícone.
+- **Cor por aplicativo:** escura o bastante para o branco ter bom contraste, e diferente das demais também em claridade.
+- **Símbolo ligado à função** do aplicativo.
+- **Arquivo-mestre:** SVG e PNG 1024×1024 de cada ícone no repositório privado `gestao-apps`, pasta `icones`; o caminho fica na planilha Controle_dos_Apps.xlsx.
+
+| Sigla | Cor | Símbolo |
+|---|---|---|
+| CGF | Azul #1E4B8C | Cifrão entre colunas crescentes |
+| RMI | Azul-petróleo #0E7490 | Sinal de Wi-Fi com ponteiro de medição |
+| GAO | Verde #15803D | Balança de dois pratos pendendo para um lado (custo x benefício) |
+| ACM | Âmbar #B45309 | Cifrão de dois traços: seta para cima e seta para baixo |
+
+Todo aplicativo novo recebe ícone neste padrão, com cor e símbolo próprios, aprovados pelo cliente.
+
 ## 18. DOCUMENTAÇÃO DE CADA PROJETO
 
 Cada projeto mantém:
@@ -727,6 +747,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 20/12/2026 | Inclusão dos itens 7.1.1 — formato do plano de ações —, 13.1 — aplicativos sujeitos ao PGR, com planilha anexa de controle — e 17.1 — sigla dos aplicativos, e de regras no item 4.4 — repetir na orientação o que o cliente precisa, sem pedir que busque em mensagens anteriores, e enviar em formato adequado à cópia o que ele precisar copiar, por determinação do cliente; demais requisitos preservados. |
 | 1.0 | 21/12/2026 | Aprovação integral pelo cliente (texto e anexos). Passa a vigente, substituindo a v0.2. O documento continua evolutivo (item 12). |
 | 1.0 | 21/12/2026 | Item 13.1: planilha anexa passa a registrar também o ícone de cada app, por determinação do cliente. |
+| 1.0 | 21/12/2026 | Inclusão do item 17.2 — padrão de ícone dos aplicativos, aprovado pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.

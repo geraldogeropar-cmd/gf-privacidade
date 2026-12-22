@@ -11,7 +11,7 @@ Atualizado em 21/12/2026.
 | Versão | Situação |
 |---|---|
 | 0.2 | Não vigente desde 21/12/2026. Preservada como histórico (item 8.4). |
-| 1.0 | **Vigente desde 21/12/2026.** Estrutura aprovada em 03/12/2026. Em 20/12/2026, incluídos os itens 4.4 (repetir na orientação; formato adequado à cópia), 7.1.1 (plano de ações), 13.1 (aplicativos sujeitos ao PGR, com planilha anexa Controle_dos_Apps.xlsx no repositório gestao-apps) e 17.1 (sigla dos aplicativos). Conteúdo integral e anexos aprovados pelo cliente em 21/12/2026. Documento evolutivo (item 12). |
+| 1.0 | **Vigente desde 21/12/2026.** Estrutura aprovada em 03/12/2026. Em 20/12/2026, incluídos os itens 4.4 (repetir na orientação; formato adequado à cópia), 7.1.1 (plano de ações), 13.1 (aplicativos sujeitos ao PGR, com planilha anexa Controle_dos_Apps.xlsx no repositório gestao-apps) e 17.1 (sigla dos aplicativos). Conteúdo integral e anexos aprovados pelo cliente em 21/12/2026. Em 21/12/2026, incluído o item 17.2 (padrão de ícone dos aplicativos). Documento evolutivo (item 12). |
 
 ## Concluído em 21/12/2026
 
