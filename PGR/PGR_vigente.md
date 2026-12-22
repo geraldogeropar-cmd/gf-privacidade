@@ -269,6 +269,8 @@ As verificações não realizadas deverão ser explicitadas.
 Uma atividade somente deverá ser considerada concluída quando os critérios estabelecidos forem atendidos.
 Pendências e limitações deverão ser claramente identificadas, acompanhadas da indicação das próximas ações.
 
+Antes de declarar uma atividade concluída, ou um equipamento ou recurso liberado, a IA deverá aplicar o checklist de encerramento (repositório gestao-apps, `CHECKLIST_ENCERRAMENTO.md`), conferindo o plano de ações inteiro e não só as tarefas do momento, e apresentar ao cliente o resultado dessa conferência.
+
 ## 8. GESTÃO DO CONHECIMENTO E DOCUMENTAÇÃO
 
 ### 8.1. Registro das decisões
@@ -755,6 +757,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 21/12/2026 | Inclusão do item 17.2 — padrão de ícone dos aplicativos, aprovado pelo cliente. |
 | 1.0 | 22/12/2026 | Item 7.2: liquidar no momento as pendências que possam ser liquidadas, por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 17: local dos arquivos dos aplicativos no notebook (`D:\AndroidStudioProjects`, pasta com a sigla), por determinação do cliente. |
+| 1.0 | 22/12/2026 | Item 7.5: checklist de encerramento obrigatório, com o resultado apresentado ao cliente, aprovado pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
