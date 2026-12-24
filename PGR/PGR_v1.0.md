@@ -273,6 +273,10 @@ Pendências e limitações deverão ser claramente identificadas, acompanhadas d
 
 Antes de declarar uma atividade concluída, ou um equipamento ou recurso liberado, a IA deverá aplicar o checklist de encerramento (repositório gestao-apps, `CHECKLIST_ENCERRAMENTO.md`), conferindo o plano de ações inteiro e não só as tarefas do momento, e apresentar ao cliente o resultado dessa conferência.
 
+### 7.6. Trabalho conforme o documentado
+
+Todo trabalho deverá estar de acordo com as definições documentadas (PGR, anexos e documentos de cada projeto). Situação não prevista nesses documentos deverá ser tratada, padronizada e documentada: decisão geral no PGR (item 11), com aprovação do cliente; decisão específica no documento do projeto (item 18). Uma atividade com situação não prevista só é considerada concluída depois desse registro (item 7.5).
+
 ## 8. GESTÃO DO CONHECIMENTO E DOCUMENTAÇÃO
 
 ### 8.1. Registro das decisões
@@ -796,6 +800,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 24/12/2026 | Item 16: trava de acesso (digital, PIN ou padrão do aparelho) em todos os aplicativos, desligada na instalação, com opção de ativação. Inclusão do item 33.1 — componentes comuns a todos os aplicativos (tela de entrada, trava de acesso, Configurações, tema escuro, ajuda por tela, ditado por voz, calculadora, busca, aviso de duplicidade, tocar edita e deslizar exclui, relatórios, backup e nome dos arquivos gerados), criados no CGF — por determinação do cliente. |
 | 1.0 | 24/12/2026 | Item 13.1: repositório do RMI atualizado de "rpi (renomeação pendente)" para "rmi" (renomeação feita em 24/12/2026, ação 15 do plano) — aprovado pelo cliente. |
 | 1.0 | 24/12/2026 | Item 13.1: repositório do CGF atualizado de "gestao-financeira-gf (renomeação pendente)" para "cgf" (renomeação feita em 24/12/2026) — por determinação do cliente. |
+| 1.0 | 24/12/2026 | Inclusão do item 7.6 — todo trabalho conforme as definições documentadas; situação não prevista tratada, padronizada e documentada — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
