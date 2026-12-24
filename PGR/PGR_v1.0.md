@@ -459,7 +459,7 @@ A situação de cada aplicativo (ícone, versão, pasta, identificação, Play S
 - Versão de depuração somente para desenvolvimento; distribuição somente com versão assinada com chave própria.
 - Backup e exportação sempre sob controle explícito do usuário.
 - Restaurar o backup deve ser simples para o usuário final, sem conhecimento técnico: no app onde o arquivo foi guardado (WhatsApp, Google Drive, e-mail etc.), tocar e segurar o arquivo, tocar em Compartilhar e escolher o aplicativo. O próprio aplicativo mostra essas instruções ao restaurar e ao fazer o backup; procurar o arquivo pelo seletor do aparelho fica só como alternativa.
-- Controle de acesso (por exemplo, biometria) e criptografia local avaliados conforme o risco dos dados tratados.
+- Trava de acesso (digital, PIN ou padrão do aparelho) em todos os aplicativos, desligada na instalação e com opção de ativação pelo usuário (item 33.1). Criptografia local avaliada conforme o risco dos dados tratados.
 
 ## 17. PRESERVAÇÃO E ORGANIZAÇÃO
 
@@ -719,6 +719,26 @@ Em aplicativos financeiros:
 
 A implementação em código de cada componente fica no manual de interface do aplicativo (item 18).
 
+### 33.1. Componentes comuns a todos os aplicativos
+
+Padrão criado no CGF e estendido a todos os aplicativos (determinação do cliente de 24/12/2026). Cada componente é obrigatório em todo aplicativo que tenha o tipo de tela ou de campo indicado na coluna "Onde se aplica". O mesmo componente tem o mesmo nome, ícone, posição e comportamento em todos os aplicativos (PGI-02).
+
+| Componente | Onde se aplica | Padrão |
+|---|---|---|
+| Tela de entrada | Todos | Cobre o aplicativo ao abrir, sem substituí-lo (o conteúdo por baixo preserva o estado). Mostra, nesta ordem: ícone do aplicativo (item 17.2), "SIGLA — Nome", versão e número da versão (build), "By Claude Code", "© 2026 Geropar", contato (`<sigla>@geropar.com.br`) e data do build. Fica visível por 2,2 s, com o botão Pausar/Continuar; tocar fora do botão entra no aplicativo. Com a trava ligada, a digital é pedida antes. |
+| Trava de acesso | Todos (item 16) | Digital ou bloqueio do aparelho (PIN ou padrão), pedida só ao abrir o aplicativo. Desligada na instalação; o usuário pode ligá-la em Configurações (seção Segurança). Aparelho sem bloqueio de tela entra sem trava. |
+| Configurações | Todos | Ícone de engrenagem na barra superior de toda tela principal, antes da Ajuda. Seções nesta ordem: Segurança, Aparência, Entrada por voz (quando houver ditado) e as seções próprias do aplicativo (por exemplo, Backup e Dados). |
+| Tema escuro | Todos | Liga e desliga em Configurações (seção Aparência) e vale na hora para o aplicativo inteiro (item 28). |
+| Ajuda por tela | Toda tela principal | Ícone "?" na barra superior. Janela flutuante que não bloqueia a tela, arrastável e redimensionável. Texto editável pelo cliente (negrito, itálico, sublinhado e cor) e anexos de arquivos. "Fechar" salva. Configurações oferece "Restaurar textos de ajuda padrão". |
+| Ditado por voz | Campos de texto livre e campos de valor | Ícone de microfone dentro do campo. Ao começar, limpa o campo. Texto livre atualiza em tempo real; valor só é aplicado no resultado final. Liga e desliga em Configurações; desligado, o ícone some. |
+| Calculadora | Campos de valor monetário | Ícone de calculadora ao lado do microfone. Teclado com +, −, ×, ÷ e vírgula, respeitando a precedência. O resultado só vai para o campo ao tocar "Usar valor". |
+| Busca por descrição | Toda lista de cadastro ou de registros | Ícone de lupa no cabeçalho da lista; filtra em tempo real, ignorando maiúsculas, minúsculas e acentos (item 26.2). |
+| Aviso de possível duplicidade | Todo cadastro com nome ou descrição | Conforme o item 26.3. |
+| Tocar edita, deslizar exclui | Toda lista de registros | Conforme o item 26.2. |
+| Relatórios | Todo cadastro e toda lista de registros | Ícone padronizado de relatórios no cabeçalho da lista; abre o relatório direto, com exportação em Excel e PDF e linha de totalização (item 26.5). |
+| Backup | Aplicativos que guardam dados do usuário | Em Configurações: "Fazer backup agora" (arquivo de dados e planilha Excel de emergência), "Restaurar backup" (cópia automática do aparelho ou, sem ela, pelo Compartilhar — item 16), lembrete de backup com frequência escolhida pelo usuário e "Apagar todos os dados", com confirmação. |
+| Nome dos arquivos gerados | Todo arquivo gerado pelo aplicativo | `<SIGLA>_<TipoDeArquivo>_<Contexto>_<AAAA-MM-DD>_<HHmmss>_v<versão>.<extensão>`; o contexto só quando houver; versão é o número da versão do aplicativo (build). |
+
 ## 34. PROCESSO DE REVISÃO E ACEITE DE TELA
 
 1. Inventariar a tela e registrar seu objetivo principal.
@@ -773,6 +793,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 23/12/2026 | Item 8.5: a releitura inclui todos os anexos do PGR, com a lista em `gestao-apps/ANEXOS_PGR.txt`, e é automática a cada mensagem do cliente — por determinação do cliente. |
 | 1.0 | 23/12/2026 | Item 8.5: releitura em duas camadas — checklist extraído do PGR a cada mensagem (por momento de uso) e PGR com anexos inteiros no início da conversa, depois de cada resumo, quando houver mudança e quando solicitado pelo cliente — aprovada pelo cliente. |
 | 1.0 | 23/12/2026 | Item 4.3: "indispensável" passa a "extremamente necessária"; item 7.1: retirada a palavra "relevante" (o planejamento vale para toda atividade) — por determinação do cliente. |
+| 1.0 | 24/12/2026 | Item 16: trava de acesso (digital, PIN ou padrão do aparelho) em todos os aplicativos, desligada na instalação, com opção de ativação. Inclusão do item 33.1 — componentes comuns a todos os aplicativos (tela de entrada, trava de acesso, Configurações, tema escuro, ajuda por tela, ditado por voz, calculadora, busca, aviso de duplicidade, tocar edita e deslizar exclui, relatórios, backup e nome dos arquivos gerados), criados no CGF — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
