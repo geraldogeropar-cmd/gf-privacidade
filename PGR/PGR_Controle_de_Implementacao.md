@@ -95,6 +95,10 @@ No Claude Code do notebook, um gancho (hook) relê a cada mensagem do cliente o 
 
 A releitura passou a ter duas camadas: a cada mensagem do cliente, o bloco “A cada resposta” de `gestao-apps/CHECKLIST_PGR.md` (checklist extraído do PGR, 51 linhas em três blocos); antes de programar (gerar app, commit, PR) ou de alterar documentos, o bloco “Programar” ou “Documentar”, por gancho automático; o PGR e os anexos inteiros no início da conversa, depois de cada resumo automático, quando houver mudança e quando o cliente pedir (mensagem com “leia/releia o PGR”). Motivo: injetar o PGR inteiro (50 KB) a cada mensagem enchia a conversa, provocava resumos e as regras se perdiam neles. Testado em 23/12/2026: os três blocos e a releitura depois de resumo dispararam sozinhos. Eficácia a verificar pelo uso (item 9.4).
 
+## Verificação de 24/12/2026 (item 4.2 — campo de mensagem do cliente)
+
+Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_PGR.md`. O texto que o próprio aplicativo do Claude sugerir no campo de mensagem é função do aplicativo, não da IA: a regra escrita não o desliga. Falta o cliente recolar o resumo no claude.ai.
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:

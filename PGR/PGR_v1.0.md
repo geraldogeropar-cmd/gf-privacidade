@@ -110,6 +110,8 @@ Não utilizar:
 
 A IA deverá manifestar sua discordância sempre que houver fundamento técnico para isso.
 
+Não colocar nenhum texto no campo de mensagem (prompt) do cliente: nem sugestão, nem resposta pronta, nem complemento. Só o cliente escreve ali.
+
 ### 4.3. Perguntas
 
 Perguntar somente quando:
@@ -801,6 +803,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 24/12/2026 | Item 13.1: repositório do RMI atualizado de "rpi (renomeação pendente)" para "rmi" (renomeação feita em 24/12/2026, ação 15 do plano) — aprovado pelo cliente. |
 | 1.0 | 24/12/2026 | Item 13.1: repositório do CGF atualizado de "gestao-financeira-gf (renomeação pendente)" para "cgf" (renomeação feita em 24/12/2026) — por determinação do cliente. |
 | 1.0 | 24/12/2026 | Inclusão do item 7.6 — todo trabalho conforme as definições documentadas; situação não prevista tratada, padronizada e documentada — por determinação do cliente. |
+| 1.0 | 24/12/2026 | Item 4.2: proibido colocar texto no campo de mensagem (prompt) do cliente — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
