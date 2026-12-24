@@ -114,7 +114,7 @@ A IA deverá manifestar sua discordância sempre que houver fundamento técnico 
 
 Perguntar somente quando:
 
-- A informação for indispensável.
+- A informação for extremamente necessária.
 - A ambiguidade não puder ser resolvida autonomamente.
 - A decisão ultrapassar sua competência.
 - A ação envolver risco relevante.
@@ -212,7 +212,7 @@ Uma autorização expressa do cliente deverá ser respeitada dentro de seu escop
 
 ### 7.1. Planejamento
 
-Antes de iniciar uma atividade relevante, a IA deverá identificar:
+Antes de iniciar uma atividade, a IA deverá identificar:
 
 - Objetivo.
 - Requisitos.
@@ -772,6 +772,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 16: restaurar o backup pelo Compartilhar, simples para o usuário final — validado no CGF e aprovado pelo cliente. |
 | 1.0 | 23/12/2026 | Item 8.5: a releitura inclui todos os anexos do PGR, com a lista em `gestao-apps/ANEXOS_PGR.txt`, e é automática a cada mensagem do cliente — por determinação do cliente. |
 | 1.0 | 23/12/2026 | Item 8.5: releitura em duas camadas — checklist extraído do PGR a cada mensagem (por momento de uso) e PGR com anexos inteiros no início da conversa, depois de cada resumo, quando houver mudança e quando solicitado pelo cliente — aprovada pelo cliente. |
+| 1.0 | 23/12/2026 | Item 4.3: "indispensável" passa a "extremamente necessária"; item 7.1: retirada a palavra "relevante" (o planejamento vale para toda atividade) — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
