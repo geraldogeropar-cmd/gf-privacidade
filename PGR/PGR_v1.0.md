@@ -428,7 +428,7 @@ Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
 | Sigla | Nome | Nome anterior | Repositório |
 |---|---|---|---|
 | CGF | Controle da Gestão Financeira | GF, CFF, GFF, controle_gastos | gestao-financeira-gf (renomeação pendente) |
-| RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rpi (renomeação pendente) |
+| RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rmi (antes rpi) |
 | GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
 | ACM | Assistente de Conversão de Moedas | conversor_moedas, CM — Conversor de Moedas | acm |
 
@@ -794,6 +794,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 23/12/2026 | Item 8.5: releitura em duas camadas — checklist extraído do PGR a cada mensagem (por momento de uso) e PGR com anexos inteiros no início da conversa, depois de cada resumo, quando houver mudança e quando solicitado pelo cliente — aprovada pelo cliente. |
 | 1.0 | 23/12/2026 | Item 4.3: "indispensável" passa a "extremamente necessária"; item 7.1: retirada a palavra "relevante" (o planejamento vale para toda atividade) — por determinação do cliente. |
 | 1.0 | 24/12/2026 | Item 16: trava de acesso (digital, PIN ou padrão do aparelho) em todos os aplicativos, desligada na instalação, com opção de ativação. Inclusão do item 33.1 — componentes comuns a todos os aplicativos (tela de entrada, trava de acesso, Configurações, tema escuro, ajuda por tela, ditado por voz, calculadora, busca, aviso de duplicidade, tocar edita e deslizar exclui, relatórios, backup e nome dos arquivos gerados), criados no CGF — por determinação do cliente. |
+| 1.0 | 24/12/2026 | Item 13.1: repositório do RMI atualizado de "rpi (renomeação pendente)" para "rmi" (renomeação feita em 24/12/2026, ação 15 do plano) — aprovado pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
