@@ -87,6 +87,10 @@ Limitação conferida em 22/12/2026: a ferramenta de leitura de páginas do clau
 
 Solução adotada em 22/12/2026 (11h27): a cópia guardada é por endereço; acrescentar ao link um complemento novo (`?v=AAAAMMDDHHMM`) faz a ferramenta buscar a versão atual — testado: o link com `?v=20261222` trouxe o item 7.5 já atualizado, enquanto o link puro seguia com a cópia de 21/12 23h41 UTC (mais de 15 h de atraso, medido às 10h03 e 11h06). As instruções do claude.ai foram recoladas pelo cliente com essa forma. Outras IAs devem usar a mesma forma (ver Como_usar_o_PGR_em_outras_IAs.md).
 
+## Verificação de 23/12/2026 (item 8.5 — releitura automática, com anexos)
+
+No Claude Code do notebook, um gancho (hook) relê a cada mensagem do cliente o PGR vigente e todos os anexos listados em `gestao-apps/ANEXOS_PGR.txt` (hoje: `Controle_dos_Apps.xlsx`, lida sem abrir o Excel). Tempo medido: cerca de 2 s por mensagem. A primeira linha traz uma marca (md5) do PGR e dos anexos; se mudar, a IA lê o texto completo de novo. Motivo: em 23/12/2026 a IA deixou de reler o PGR durante a sessão e perguntou ao cliente o que o PGR já decidia (padronização entre apps, PGI-02).
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
