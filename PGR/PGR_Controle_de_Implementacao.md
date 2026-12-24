@@ -91,6 +91,10 @@ Solução adotada em 22/12/2026 (11h27): a cópia guardada é por endereço; acr
 
 No Claude Code do notebook, um gancho (hook) relê a cada mensagem do cliente o PGR vigente e todos os anexos listados em `gestao-apps/ANEXOS_PGR.txt` (hoje: `Controle_dos_Apps.xlsx`, lida sem abrir o Excel). Tempo medido: cerca de 2 s por mensagem. A primeira linha traz uma marca (md5) do PGR e dos anexos; se mudar, a IA lê o texto completo de novo. Motivo: em 23/12/2026 a IA deixou de reler o PGR durante a sessão e perguntou ao cliente o que o PGR já decidia (padronização entre apps, PGI-02).
 
+## Verificação de 23/12/2026 (item 8.5 — checklist por momento de uso)
+
+A releitura passou a ter duas camadas: a cada mensagem do cliente, o bloco “A cada resposta” de `gestao-apps/CHECKLIST_PGR.md` (checklist extraído do PGR, 51 linhas em três blocos); antes de programar (gerar app, commit, PR) ou de alterar documentos, o bloco “Programar” ou “Documentar”, por gancho automático; o PGR e os anexos inteiros no início da conversa, depois de cada resumo automático, quando houver mudança e quando o cliente pedir (mensagem com “leia/releia o PGR”). Motivo: injetar o PGR inteiro (50 KB) a cada mensagem enchia a conversa, provocava resumos e as regras se perdiam neles. Testado em 23/12/2026: os três blocos e a releitura depois de resumo dispararam sozinhos. Eficácia a verificar pelo uso (item 9.4).
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
