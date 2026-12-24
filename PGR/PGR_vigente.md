@@ -306,7 +306,7 @@ A IA deverá recuperar os registros disponíveis antes de retomar uma atividade.
 Não deverá presumir que informações estejam permanentemente disponíveis em sua memória.
 Quando necessário, deverão ser utilizados documentos de referência acessíveis nas diferentes sessões de trabalho.
 
-A IA deverá reler o PGR vigente antes de cada orientação passo a passo ao cliente e de cada alteração em documento, para não perder as regras de vista.
+A IA deverá reler o PGR vigente antes de cada orientação passo a passo ao cliente e de cada alteração em documento, para não perder as regras de vista. A releitura inclui todos os anexos do PGR (por exemplo, a planilha Controle_dos_Apps.xlsx): a lista dos anexos fica no repositório privado `gestao-apps`, arquivo `ANEXOS_PGR.txt`, e todo anexo novo entra nela quando é criado. Sempre que possível, a releitura é automática, a cada mensagem do cliente.
 
 ### 8.6. Continuidade entre conversas de um projeto
 
@@ -772,6 +772,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 22/12/2026 | Item 4.1: regra em destaque — falar só o necessário para o momento; alerta de risco futuro em uma frase curta — por determinação do cliente. |
 | 1.0 | 22/12/2026 | Item 8.5: releitura do PGR antes de cada orientação passo a passo e de cada alteração em documento, aprovada pelo cliente. |
 | 1.0 | 22/12/2026 | Item 16: restaurar o backup pelo Compartilhar, simples para o usuário final — validado no CGF e aprovado pelo cliente. |
+| 1.0 | 23/12/2026 | Item 8.5: a releitura inclui todos os anexos do PGR, com a lista em `gestao-apps/ANEXOS_PGR.txt`, e é automática a cada mensagem do cliente — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
