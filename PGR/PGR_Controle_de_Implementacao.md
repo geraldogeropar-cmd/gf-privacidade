@@ -99,6 +99,14 @@ A releitura passou a ter duas camadas: a cada mensagem do cliente, o bloco “A 
 
 Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_PGR.md`. O texto que o próprio aplicativo do Claude sugerir no campo de mensagem é função do aplicativo, não da IA: a regra escrita não o desliga. Falta o cliente recolar o resumo no claude.ai.
 
+## Verificação de 26/12/2026 (item 13.1 — app novo ACC)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências: não muda nenhum dos 9 itens; nada a recolar. ✓
+3. CLAUDE.md do ACC: criar junto com o repositório `acc`, com a regra do link fixo do PGR. Pendente (ação 36 do plano).
+4. CLAUDE.md geral do notebook: aponta para o link fixo, segundo as verificações anteriores; não conferido em 26/12/2026 (notebook sem acesso nesta conversa).
+5. Planilha Controle_dos_Apps.xlsx e plano único com o ACC. ✓
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:
