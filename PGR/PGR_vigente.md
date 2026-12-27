@@ -439,7 +439,7 @@ Todo aplicativo novo é incluído nesta tabela quando sua criação é iniciada.
 | RMI | Registrador de Medição da Internet | RPI — Registro de Parâmetros de Internet | rmi (antes rpi) |
 | GAO | Guia para Avaliação de Oportunidades | Avaliador de Oportunidades, avaliador_oportunidades | gao |
 | ACM | Assistente de Conversão de Moedas | conversor_moedas, CM — Conversor de Moedas | acm |
-| ACC | Assistente de Conversão Culinária | — (app novo) | acc (a criar) |
+| ACC | Assistente de Conversão Culinária | — (app novo) | acc |
 
 A situação de cada aplicativo (ícone, versão, pasta, identificação, Play Store, chave de assinatura, pendências e próxima ação) é controlada na planilha anexa `Controle_dos_Apps.xlsx`, no repositório privado `gestao-apps` — fonte única dessas informações (item 8.2).
 
@@ -512,6 +512,7 @@ Todos os aplicativos seguem o mesmo padrão de ícone (aprovado pelo cliente em 
 | RMI | Azul-petróleo #0E7490 | Sinal de Wi-Fi com ponteiro de medição |
 | GAO | Verde #15803D | Balança de dois pratos pendendo para um lado (custo x benefício) |
 | ACM | Âmbar #B45309 | Cifrão de dois traços: seta para cima e seta para baixo |
+| ACC | Vinho #9F1239 | Xícara medidora com marcas de graduação |
 
 Todo aplicativo novo recebe ícone neste padrão, com cor e símbolo próprios, aprovados pelo cliente.
 
@@ -808,6 +809,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 24/12/2026 | Inclusão do item 7.6 — todo trabalho conforme as definições documentadas; situação não prevista tratada, padronizada e documentada — por determinação do cliente. |
 | 1.0 | 24/12/2026 | Item 4.2: proibido colocar texto no campo de mensagem (prompt) do cliente — por determinação do cliente. |
 | 1.0 | 26/12/2026 | Item 13.1: inclusão do ACC — Assistente de Conversão Culinária, app novo — nome e plano aprovados pelo cliente. |
+| 1.0 | 26/12/2026 | Item 17.2: ícone do ACC, aprovado pelo cliente; item 13.1: repositório acc criado. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.

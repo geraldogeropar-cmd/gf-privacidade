@@ -103,9 +103,15 @@ Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_
 
 1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
 2. Resumo das preferências: não muda nenhum dos 9 itens; nada a recolar. ✓
-3. CLAUDE.md do ACC: criar junto com o repositório `acc`, com a regra do link fixo do PGR. Pendente (ação 36 do plano).
+3. CLAUDE.md do ACC: criado no repositório `acc`, com a regra do link fixo do PGR (ação 36 do plano). ✓
 4. CLAUDE.md geral do notebook: aponta para o link fixo, segundo as verificações anteriores; não conferido em 26/12/2026 (notebook sem acesso nesta conversa).
 5. Planilha Controle_dos_Apps.xlsx e plano único com o ACC. ✓
+
+## Verificação de 26/12/2026 (item 17.2 — ícone do ACC)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências e CLAUDE.md dos apps: nada a alterar. ✓
+3. Arquivos-mestre em `gestao-apps/icones` e planilha atualizada. ✓
 
 ## Pendências
 
