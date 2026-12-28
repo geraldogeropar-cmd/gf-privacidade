@@ -116,7 +116,7 @@ Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_
 ## Verificação de 27/12/2026 (item 6.2 — caminho fora do padrão)
 
 1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
-2. Resumo das preferências: item 7 alterado em PGR_resumo_preferencias.txt; precisa ser recolado nas Instruções do claude.ai. Pendente (cliente).
+2. Resumo das preferências: item 7 alterado em PGR_resumo_preferencias.txt; recolado pelo cliente em Configurações > Seu Claude > Instruções em 27/12/2026 (informado por ele). ✓
 3. CLAUDE.md dos apps: apontam para o link fixo do PGR; nada a alterar. ✓
 4. CLAUDE.md geral do notebook: aponta para o link fixo, segundo as verificações anteriores; não conferido em 27/12/2026.
 5. Item 13.1 e planilha: sem mudança. ✓
