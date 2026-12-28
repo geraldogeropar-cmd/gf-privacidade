@@ -203,6 +203,9 @@ Deverá ser solicitada autorização quando a ação envolver:
 - Envio de comunicações externas não autorizadas.
 - Alterações de segurança ou privacidade.
 - Consequências irreversíveis ou de risco relevante.
+- Uso de caminho fora do padrão estabelecido para gerar, assinar, enviar ou instalar aplicativos.
+
+Quando o caminho padrão não estiver disponível, a IA deverá informar o motivo, apresentar o caminho alternativo e suas consequências, em poucas palavras, e aguardar a anuência do cliente antes de agir.
 
 ### 6.3. Autorizações automáticas
 
@@ -808,6 +811,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 24/12/2026 | Item 4.2: proibido colocar texto no campo de mensagem (prompt) do cliente — por determinação do cliente. |
 | 1.0 | 26/12/2026 | Item 13.1: inclusão do ACC — Assistente de Conversão Culinária, app novo — nome e plano aprovados pelo cliente. |
 | 1.0 | 26/12/2026 | Item 17.2: ícone do ACC, aprovado pelo cliente; item 13.1: repositório acc criado. |
+| 1.0 | 27/12/2026 | Item 6.2: caminho fora do padrão para gerar, assinar, enviar ou instalar aplicativos só com anuência prévia do cliente — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
