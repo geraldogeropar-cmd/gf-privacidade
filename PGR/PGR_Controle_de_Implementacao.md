@@ -135,7 +135,14 @@ Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_
 1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
 2. Resumo das preferências: não trata de chats por projeto; nada a recolar. ✓
 3. Prazo de guarda das conversas: `cleanupPeriodDays` em 3650 dias na configuração do Claude Code do notebook; conferido em 02/01/2027. ✓
-4. Índice `gestao-apps/INDICE_DE_ASSUNTOS.md` e linha 8.6 do `CHECKLIST_PGR.md`: criar e ajustar. Pendente (Claude).
+4. Índice `gestao-apps/INDICE_DE_ASSUNTOS.md` e linha 8.6 do `CHECKLIST_PGR.md`: criados e ajustados em 02/01/2027. ✓
+
+## Verificação de 02/01/2027 (itens 4.4, 7.4 e 7.5 — refazer caminho, teste de uso e encerramento de assunto)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências: sem alteração nesta revisão.
+3. CLAUDE.md dos apps: apontam para o link fixo do PGR; nada a alterar. ✓
+4. Linhas 4.4, 7.4 e 7.5 do `gestao-apps/CHECKLIST_PGR.md`: incluir depois do aceite desta alteração. Pendente (Claude).
 
 ## Pendências
 
