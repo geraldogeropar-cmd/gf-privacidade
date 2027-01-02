@@ -121,6 +121,15 @@ Regra incluída no PGR, no resumo das preferências e em `gestao-apps/CHECKLIST_
 4. CLAUDE.md geral do notebook: aponta para o link fixo, segundo as verificações anteriores; não conferido em 27/12/2026.
 5. Item 13.1 e planilha: sem mudança. ✓
 
+## Verificação de 02/01/2027 (item 7.5.1 — encerramento do uso do notebook)
+
+1. PGR_v1.0.md, PGR_vigente.md e PDF atualizados. ✓
+2. Resumo das preferências: o item 8 já trata da liberação do notebook; nada a recolar. ✓
+3. CLAUDE.md dos apps: apontam para o link fixo do PGR; nada a alterar. ✓
+4. CLAUDE.md geral do notebook: aponta para o link fixo; conferido em 02/01/2027. ✓
+5. Item 13.1 e planilha: sem mudança. ✓
+6. `gestao-apps/CHECKLIST_PGR.md` e `CHECKLIST_ENCERRAMENTO.md`: incluir a remissão ao item 7.5.1 depois que ele entrar em vigor. Pendente (Claude).
+
 ## Pendências
 
 1. Com gravação liberada no repositório `gestao-financeira-gf`:

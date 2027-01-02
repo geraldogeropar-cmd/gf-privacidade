@@ -278,6 +278,35 @@ Pendências e limitações deverão ser claramente identificadas, acompanhadas d
 
 Antes de declarar uma atividade concluída, ou um equipamento ou recurso liberado, a IA deverá aplicar o checklist de encerramento (repositório gestao-apps, `CHECKLIST_ENCERRAMENTO.md`), conferindo o plano de ações inteiro e não só as tarefas do momento, e apresentar ao cliente o resultado dessa conferência.
 
+#### 7.5.1. Encerramento do uso do notebook
+
+Aplica-se antes de dispensar quem está no notebook, ou de desligá-lo.
+
+A IA faz, sem ajuda do cliente:
+
+1. Termina ou interrompe com segurança o que estiver rodando (geração de APK, cópia, envio).
+2. Aplica o checklist de encerramento (item 7.5).
+3. Confere se tudo foi enviado ao GitHub e se as chaves têm cópia de segurança fora do notebook.
+4. Confere se o que foi produzido chegou ao destino e funciona, com a confirmação do cliente.
+5. Lista o que ainda exige alguém no notebook. Se der para resolver na hora, resolve antes de liberar.
+6. Registra no plano o ponto em que parou e a próxima ação.
+
+Depois, conforme o caso:
+
+| Notebook vai ficar ligado, para uso pelo celular | Notebook vai ser desligado |
+|---|---|
+| A IA confere energia, tampa, Wi-Fi e reinício pendente do Windows | A IA confirma que nada está rodando nem sendo enviado (Drive, OneDrive) |
+| O cliente manda uma mensagem pelo celular e recebe a resposta | A IA avisa que o acesso pelo celular vai parar |
+| A pessoa deixa o notebook na tomada, com a janela do Claude Code aberta | A pessoa desliga pelo menu Iniciar |
+
+Liberação: a IA só libera com uma destas frases:
+
+- "Notebook liberado: pode ficar ligado e sem ninguém."
+- "Notebook liberado: pode desligar."
+- "Notebook não liberado: falta…", com o motivo e uma única ação.
+
+Volta ao uso: se o notebook desligar, reiniciar ou perder o acesso, alguém precisa ligá-lo, entrar no Windows e reabrir a conversa no Claude Code com o acesso remoto ativado.
+
 ### 7.6. Trabalho conforme o documentado
 
 Todo trabalho deverá estar de acordo com as definições documentadas (PGR, anexos e documentos de cada projeto). Situação não prevista nesses documentos deverá ser tratada, padronizada e documentada: decisão geral no PGR (item 11), com aprovação do cliente; decisão específica no documento do projeto (item 18). Uma atividade com situação não prevista só é considerada concluída depois desse registro (item 7.5).
@@ -812,6 +841,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 26/12/2026 | Item 13.1: inclusão do ACC — Assistente de Conversão Culinária, app novo — nome e plano aprovados pelo cliente. |
 | 1.0 | 26/12/2026 | Item 17.2: ícone do ACC, aprovado pelo cliente; item 13.1: repositório acc criado. |
 | 1.0 | 27/12/2026 | Item 6.2: caminho fora do padrão para gerar, assinar, enviar ou instalar aplicativos só com anuência prévia do cliente — por determinação do cliente. |
+| 1.0 | 02/01/2027 | Inclusão do item 7.5.1 — procedimento de encerramento do uso do notebook (ficar ligado para uso pelo celular, ou desligar) — por determinação do cliente, texto aprovado em 02/01/2027. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
