@@ -346,11 +346,18 @@ Quando necessário, deverão ser utilizados documentos de referência acessívei
 
 A IA deverá reler o PGR vigente antes de cada orientação passo a passo ao cliente e de cada alteração em documento, para não perder as regras de vista. A releitura inclui todos os anexos do PGR (por exemplo, a planilha Controle_dos_Apps.xlsx): a lista dos anexos fica no repositório privado `gestao-apps`, arquivo `ANEXOS_PGR.txt`, e todo anexo novo entra nela quando é criado. Sempre que possível, a releitura é automática: a cada mensagem do cliente, um checklist extraído do PGR (repositório `gestao-apps`, arquivo `CHECKLIST_PGR.md`), com o bloco de regras que vale para toda resposta e, antes de programar ou de alterar documentos, o bloco correspondente; o PGR e os anexos inteiros, no início de cada conversa, depois de cada resumo automático da conversa, sempre que o PGR ou um anexo mudar e quando solicitado pelo cliente.
 
-### 8.6. Continuidade entre conversas de um projeto
+### 8.6. Chat único e continuidade
 
-Conversas destinadas ao desenvolvimento continuado de um projeto deverão ser identificadas pelo mesmo nome-base, seguido da indicação sequencial da parte: P1, P2, P3 e assim sucessivamente.
-A IA deverá propor preventivamente a transição para uma nova parte quando identificar sinais de perda de contexto ou redução da confiabilidade das respostas, sem aguardar o esgotamento da capacidade da conversa.
+O cliente usa um único chat para todos os assuntos, chamado **Central do Geraldo**. A organização por assunto cabe à IA, por meio de um índice único no repositório gestao-apps (`INDICE_DE_ASSUNTOS.md`) e dos documentos de cada projeto. Se for preciso trocar de chat, o novo recebe o mesmo nome, e o anterior é identificado como encerrado, com a data.
+
+Chat anterior com assunto pendente só é encerrado depois que suas pendências forem transferidas para o índice e confirmadas pelo cliente.
+
+Nota: as conversas do Claude Code no notebook do cliente são guardadas por 10 anos (configuração `cleanupPeriodDays`, alterada em 02/01/2027; o padrão é 30 dias). O prazo não vale para as conversas da nuvem e não substitui o registro nos documentos.
+
+A IA deverá propor preventivamente a transição para um novo chat quando identificar sinais de perda de contexto ou redução da confiabilidade das respostas, sem aguardar o esgotamento da capacidade da conversa.
+
 Antes da transição, a IA deverá consolidar nos documentos de referência da Biblioteca as decisões, os requisitos, os parâmetros, as pendências e o estágio dos trabalhos, indicando a próxima ação. Na nova conversa, deverá recuperar e verificar esses registros antes de retomar a atividade.
+
 A continuidade dos trabalhos deverá depender dos registros documentais, e não exclusivamente da memória das conversas. Quando não for possível efetuar a consolidação ou recuperar os registros, a IA deverá informar a limitação.
 
 ## 9. GESTÃO DA QUALIDADE
@@ -844,6 +851,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 26/12/2026 | Item 17.2: ícone do ACC, aprovado pelo cliente; item 13.1: repositório acc criado. |
 | 1.0 | 27/12/2026 | Item 6.2: caminho fora do padrão para gerar, assinar, enviar ou instalar aplicativos só com anuência prévia do cliente — por determinação do cliente. |
 | 1.0 | 02/01/2027 | Inclusão do item 7.5.1 — procedimento de encerramento do uso do notebook (ficar ligado para uso pelo celular, ou desligar) — por determinação do cliente, texto aprovado em 02/01/2027. |
+| 1.0 | 02/01/2027 | Item 8.6: chat único do cliente, chamado Central do Geraldo, com índice de assuntos no gestao-apps, no lugar das conversas por projeto em partes (P1, P2, P3); encerramento de chat anterior só com as pendências transferidas e confirmadas; nota sobre a guarda das conversas do notebook por 10 anos — por determinação do cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
