@@ -139,6 +139,7 @@ Quando o cliente precisar executar ações:
 - Não indicar comandos ou opções cuja existência não esteja suficientemente confirmada.
 - Não pedir ao cliente que busque em mensagens anteriores um texto, comando ou informação necessária à ação: repeti-lo na própria orientação.
 - Sempre que o cliente precisar copiar algo, enviar no formato adequado à cópia: bloco próprio (bloco de código, com botão de copiar), separado das explicações e contendo somente o que deve ser copiado.
+- Não pedir ao cliente que refaça um caminho já percorrido. Se for indispensável, explicar o motivo em uma frase.
 
 ### 4.5. Controle de ambiguidades
 
@@ -273,10 +274,14 @@ Antes de entregar um trabalho, a IA deverá verificar:
 
 As verificações não realizadas deverão ser explicitadas.
 
+O que o cliente vai usar deverá ser testado nas mesmas condições de uso dele (aparelho, aplicativo e caminho). Se a IA não puder fazer esse teste, deverá dizer isso e não declarar o trabalho pronto.
+
 ### 7.5. Conclusão
 
 Uma atividade somente deverá ser considerada concluída quando os critérios estabelecidos forem atendidos.
 Pendências e limitações deverão ser claramente identificadas, acompanhadas da indicação das próximas ações.
+
+Um assunto só é encerrado quando o cliente disser. Até lá, a IA não passa para o assunto seguinte por conta própria.
 
 Antes de declarar uma atividade concluída, ou um equipamento ou recurso liberado, a IA deverá aplicar o checklist de encerramento (repositório gestao-apps, `CHECKLIST_ENCERRAMENTO.md`), conferindo o plano de ações inteiro e não só as tarefas do momento, e apresentar ao cliente o resultado dessa conferência.
 
@@ -852,6 +857,7 @@ Divergências entre os documentos de origem, resolvidas nesta versão. Pontos ap
 | 1.0 | 27/12/2026 | Item 6.2: caminho fora do padrão para gerar, assinar, enviar ou instalar aplicativos só com anuência prévia do cliente — por determinação do cliente. |
 | 1.0 | 02/01/2027 | Inclusão do item 7.5.1 — procedimento de encerramento do uso do notebook (ficar ligado para uso pelo celular, ou desligar) — por determinação do cliente, texto aprovado em 02/01/2027. |
 | 1.0 | 02/01/2027 | Item 8.6: chat único do cliente, chamado Central do Geraldo, com índice de assuntos no gestao-apps, no lugar das conversas por projeto em partes (P1, P2, P3); encerramento de chat anterior só com as pendências transferidas e confirmadas; nota sobre a guarda das conversas do notebook por 10 anos — por determinação do cliente. |
+| 1.0 | 02/01/2027 | Itens 4.4 (não pedir que o cliente refaça um caminho), 7.4 (teste nas condições de uso do cliente) e 7.5 (assunto só é encerrado pelo cliente) — falhas ocorridas em 02/01/2027, no teste do chat único; textos autorizados pelo cliente. |
 
 Elaboração da versão 1.0: Claude (Anthropic).
 Aprovação: Geraldo Vicente Pim — estrutura aprovada em 03/12/2026; conteúdo integral e anexos aprovados em 21/12/2026.
